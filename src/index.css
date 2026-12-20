@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-prepamic-purple: #6418C8;
+  --color-prepamic-dark-purple: #301064;
+  --color-prepamic-pink: #EC54C7;
+  --color-prepamic-light-purple: #F4EAFF;
+  --color-prepamic-soft-bg: #FBF9FF;
+  --color-prepamic-dark-text: #171426;
+  --color-prepamic-secondary-text: #625D70;
+  --color-prepamic-border: #EEE5FB;
+  --color-prepamic-blue: #2877DF;
+
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #171426;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #6418C8;
+    outline-offset: 2px;
+  }
+}
+
+.prepamic-gradient-text {
+  background-image: linear-gradient(110deg, #6418C8 0%, #9E34CE 48%, #EC54C7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.prepamic-gradient-bg {
+  background-image: linear-gradient(135deg, #6418C8 0%, #8C2BCB 55%, #EC54C7 100%);
+}
+
+.prepamic-hero-backdrop {
+  background:
+    radial-gradient(circle at 86% 18%, rgba(236, 84, 199, 0.11), transparent 36%),
+    radial-gradient(circle at 12% 22%, rgba(100, 24, 200, 0.08), transparent 40%),
+    linear-gradient(180deg, #FBF9FF 0%, #FFFFFF 100%);
+}
+
+.prepamic-cta-backdrop {
+  background-image: linear-gradient(122deg, #301064 0%, #6418C8 50%, #C83CC4 85%, #EC54C7 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

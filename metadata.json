@@ -1,0 +1,6 @@
+{
+  "name": "PREPAMIC",
+  "description": "Prepare Smart. Practice Better. Succeed Together. Educational entrance preparation platform for Class 11, Class 12, IOE Engineering, and CEE Medical aspirants in Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
